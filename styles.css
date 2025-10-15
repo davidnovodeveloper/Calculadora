@@ -20,6 +20,7 @@ body {
     border-radius: 30px;
     border: 2px solid black;
     padding-right: 20px;
+    background-color: white;
 }
 #screen h1 {
     text-align: right;
